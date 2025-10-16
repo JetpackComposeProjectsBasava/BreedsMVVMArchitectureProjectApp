@@ -82,8 +82,8 @@ sealed class UiState {
 }
 ```
 
-The ViewModel exposes this state as a StateFlow, observed in Compose with collectAsState():
-- val state = viewModel.uiState.collectAsState()
+The ViewModel exposes this state as a StateFlow, observed in Compose with **`collectAsState()`**:
+- **`val state = viewModel.uiState.collectAsState()`**
 
 ---
 
