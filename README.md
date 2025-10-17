@@ -3,7 +3,7 @@
 
 ## Main ScreenShot
 
-<img width="470" height="1001" alt="image" src="https://github.com/user-attachments/assets/00c0bffe-8b3e-4bae-8bd4-2998aded8bd5" />
+<img width="235" height="500" alt="image" src="https://github.com/user-attachments/assets/00c0bffe-8b3e-4bae-8bd4-2998aded8bd5" />
 
 ---
 
